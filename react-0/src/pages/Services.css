@@ -1,0 +1,126 @@
+/* Services.css */
+
+.services-page {
+  background-color: var(--blanco);
+}
+
+/* ── Hero ── */
+.svc-hero {
+  background: linear-gradient(135deg, var(--negro) 0%, #200818 100%);
+  padding: 36px 24px 28px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.svc-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      transparent 0px, transparent 18px,
+      var(--rosa-medio) 18px, var(--rosa-medio) 20px
+    );
+  opacity: 0.08;
+  pointer-events: none;
+}
+
+.svc-hero-inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: center;
+}
+
+/* ── Cards Grid ── */
+.svc-cards-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding: 28px 24px 20px;
+}
+
+/* ── Individual Card ── */
+.svc-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.svc-card--open {
+  box-shadow: 6px 6px 0px var(--rosa-oscuro);
+}
+
+.svc-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px var(--negro);
+}
+
+.svc-card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 20px;
+  background: linear-gradient(90deg, var(--rosa-claro) 0%, var(--blanco) 100%);
+  border-bottom: 2.5px solid var(--negro);
+}
+
+.svc-kaomoji {
+  font-size: 1.1rem;
+}
+
+.svc-title {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: var(--negro);
+  letter-spacing: 0.02em;
+}
+
+.svc-card-body {
+  padding: 18px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.svc-short {
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: #333;
+}
+
+/* ── Detail Expansion ── */
+.svc-detail {
+  animation: fadeIn 0.25s ease-out;
+}
+
+.svc-full {
+  font-size: 0.85rem;
+  line-height: 1.75;
+  color: #444;
+  white-space: pre-line;
+  margin-bottom: 14px;
+  font-family: var(--font-sans);
+}
+
+.svc-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.svc-list li {
+  font-size: 0.85rem;
+  color: var(--negro);
+  display: flex;
+  align-items: center;
+}
+
+.svc-btn {
+  align-self: flex-start;
+}

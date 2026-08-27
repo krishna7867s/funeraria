@@ -1,0 +1,121 @@
+/* App.css — layout shell */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-shell {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 16px 60px;
+  width: 100%;
+}
+
+/* ─── HEADER ─── */
+.site-header {
+  background-color: var(--negro);
+  border-bottom: 4px solid var(--rosa-medio);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 14px 20px 0;
+}
+
+.header-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-bottom: 6px;
+}
+
+.site-logo {
+  font-family: var(--font-script);
+  font-size: 2rem;
+  color: var(--rosa);
+  letter-spacing: 0.04em;
+  line-height: 1;
+  text-shadow: 2px 2px 0 var(--rosa-oscuro);
+}
+
+.site-logo-sub {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  color: var(--rosa-medio);
+  display: block;
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+
+.header-kaomoji {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--rosa-medio);
+  letter-spacing: 0.05em;
+}
+
+/* ─── NAV BAR ─── */
+.nav-bar {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  border-bottom: none;
+  padding-top: 10px;
+}
+
+.nav-bar .nav-tab {
+  border-radius: 8px 8px 0 0;
+  border-color: var(--rosa-medio);
+  color: var(--rosa-claro);
+  background-color: transparent;
+}
+
+.nav-bar .nav-tab:hover {
+  background-color: #1a1a1a;
+}
+
+.nav-bar .nav-tab.active {
+  background-color: var(--rosa);
+  color: var(--negro);
+  border-color: var(--rosa-medio);
+  border-bottom: 2.5px solid var(--rosa);
+}
+
+/* ─── CONTENT FRAME ─── */
+.content-frame {
+  background-color: var(--blanco);
+  border: 3px solid var(--negro);
+  border-top: none;
+  border-radius: 0 0 16px 16px;
+  box-shadow: 5px 5px 0px var(--negro);
+  margin-bottom: 32px;
+  overflow: hidden;
+}
+
+/* ─── FOOTER ─── */
+.site-footer {
+  background-color: var(--negro);
+  color: var(--rosa-medio);
+  text-align: center;
+  padding: 18px;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  border-top: 3px solid var(--rosa-medio);
+}
+
+.site-footer a {
+  color: var(--rosa);
+  text-decoration: none;
+}
+.site-footer a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,145 @@
+/* Home.css */
+
+/* ── Hero Block ── */
+.home-hero {
+  background: linear-gradient(180deg, var(--negro) 0%, #1a0810 100%);
+  padding: 40px 24px 32px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.home-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle, var(--rosa-medio) 1px, transparent 1px);
+  background-size: 18px 18px;
+  opacity: 0.15;
+  pointer-events: none;
+}
+
+.home-hero-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.home-title {
+  font-family: var(--font-serif);
+  font-weight: 900;
+  font-size: clamp(3.5rem, 10vw, 6rem);
+  color: var(--rosa);
+  text-shadow:
+    3px 3px 0 var(--rosa-oscuro),
+    6px 6px 0 rgba(200, 112, 140, 0.3);
+  letter-spacing: 0.18em;
+  margin: 10px 0 6px;
+  line-height: 1;
+}
+
+.home-subtitle {
+  font-family: var(--font-script);
+  font-size: 1.4rem;
+  color: var(--rosa-claro);
+  margin-bottom: 14px;
+  letter-spacing: 0.05em;
+}
+
+.home-kaomoji-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin: 10px 0 18px;
+}
+
+.home-welcome-text {
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  color: var(--rosa-claro);
+  line-height: 1.7;
+  max-width: 480px;
+  margin: 0 auto 16px;
+  opacity: 0.9;
+}
+
+/* ── Illustrations ── */
+.illus-section {
+  display: flex;
+  gap: 20px;
+  padding: 28px 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+  background-color: var(--gris-claro);
+}
+
+.illus-card {
+  flex: 1 1 200px;
+  max-width: 220px;
+  padding: 22px 18px 16px;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.illus-card:hover {
+  transform: translate(-2px, -4px);
+  box-shadow: 6px 8px 0px var(--negro);
+}
+
+.illus-label {
+  font-family: var(--font-script);
+  font-size: 1.15rem;
+  color: var(--rosa-oscuro);
+  margin-top: 12px;
+  margin-bottom: 4px;
+}
+
+/* ── Guidelines ── */
+.guidelines-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.guidelines-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--negro);
+}
+
+.guideline-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  min-width: 10px;
+  background-color: var(--rosa);
+  border: 2px solid var(--negro);
+  border-radius: 50%;
+  margin-top: 5px;
+}
+
+/* ── Closing Banner ── */
+.closing-banner {
+  padding: 0 24px 32px;
+}
+
+.closing-polka {
+  padding: 18px 24px;
+  text-align: center;
+}
+
+.closing-text {
+  font-family: var(--font-script);
+  font-size: 1.2rem;
+  color: var(--negro);
+  background: rgba(255,255,255,0.75);
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 8px;
+}
