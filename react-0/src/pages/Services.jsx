@@ -1,5 +1,5 @@
-import { useState } from 'react'
 import './Services.css'
+import ServiceCard from '../components/ServiceCard'
 
 const services = [
   {
@@ -65,49 +65,6 @@ También contamos con grupos de apoyo mensuales en un ambiente cálido y seguro.
   },
 ]
 
-function ServiceCard({ svc }) {
-  const [open, setOpen] = useState(false)
-
-  return (
-    <div className={`svc-card panel ${open ? 'svc-card--open' : ''}`}>
-      <div className="svc-card-header">
-        <span className="kaomoji svc-kaomoji">{svc.kaomoji}</span>
-        <h2 className="svc-title">{svc.title}</h2>
-      </div>
-      <div className="svc-card-body">
-        <p className="svc-short">{svc.shortDesc}</p>
-
-        {open && (
-          <div className="svc-detail">
-            <div className="stripe-divider" style={{margin:'12px 0'}} />
-            <p className="svc-full">{svc.fullDesc}</p>
-            <ul className="svc-list">
-              {svc.details.map((d, i) => (
-                <li key={i}>
-                  <span className="guideline-dot" style={{
-                    display:'inline-block', width:8, height:8, minWidth:8,
-                    background:'var(--rosa)', border:'2px solid var(--negro)',
-                    borderRadius:'50%', marginRight:8, marginBottom:-1
-                  }} />
-                  {d}
-                </li>
-              ))}
-            </ul>
-          </div>
-        )}
-
-        <button
-          className={`btn-y2k svc-btn ${open ? 'btn-dark' : ''}`}
-          onClick={() => setOpen(o => !o)}
-          aria-expanded={open}
-        >
-          {open ? '- Cerrar detalles' : '+ Ver detalles'}
-        </button>
-      </div>
-    </div>
-  )
-}
-
 function Services() {
   return (
     <div className="page-view services-page">
@@ -133,7 +90,7 @@ function Services() {
       {/* ── Service Cards ── */}
       <div className="svc-cards-grid">
         {services.map(svc => (
-          <ServiceCard key={svc.id} svc={svc} />
+          <ServiceCard key={svc.id} service={svc} />
         ))}
       </div>
 
